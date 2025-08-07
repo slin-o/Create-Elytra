@@ -1,0 +1,5 @@
+{
+  "itemGroup.create_elytra": "Example Mod Tab",
+  "block.create_elytra.example_block": "Example Block",
+  "item.create_elytra.example_item": "Example Item"
+}
